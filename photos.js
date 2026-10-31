@@ -6504,6 +6504,81 @@ const SECTIONS = [
         "text": "Others"
       },
       {
+        "src": "images/Others/photo_2026-11-01 01.34.40.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.34.40.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.34.44.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.34.44.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.34.46.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.34.46.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.34.51.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.34.51.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.01.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.01.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.12.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.12.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.23.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.23.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.29.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.29.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.35.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.35.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.39.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.39.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.41.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.41.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.46.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.46.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.35.55.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.35.55.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.36.13.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.36.13.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/photo_2026-11-01 01.36.20.jpeg",
+        "thumb": "thumbnails/Others/photo_2026-11-01 01.36.20.webp",
+        "text": "Others"
+      },
+      {
         "src": "images/Others/Snapchat-507860946 Large.jpeg",
         "thumb": "thumbnails/Others/Snapchat-507860946 Large.webp",
         "text": "Others"
