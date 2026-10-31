@@ -6204,6 +6204,11 @@ const SECTIONS = [
     "name": "Others",
     "photos": [
       {
+        "src": "images/Others/1000205114.jpeg",
+        "thumb": "thumbnails/Others/1000205114.webp",
+        "text": "Others"
+      },
+      {
         "src": "images/Others/IMG_6724 Large.jpeg",
         "thumb": "thumbnails/Others/IMG_6724 Large.webp",
         "text": "Others"
@@ -6331,6 +6336,41 @@ const SECTIONS = [
       {
         "src": "images/Others/IMG_20260816_004546.jpg",
         "thumb": "thumbnails/Others/IMG_20260816_004546.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204531_286.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204531_286.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204604_452.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204604_452.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204611_243.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204611_243.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204611_894.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204611_894.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204622_710.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204622_710.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_204622_764.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_204622_764.webp",
+        "text": "Others"
+      },
+      {
+        "src": "images/Others/IMG_20261031_211153.jpg",
+        "thumb": "thumbnails/Others/IMG_20261031_211153.webp",
         "text": "Others"
       },
       {
